@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote - VoteSys</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">🗳️ VoteSys</div>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="vote.html" class="active">Vote</a></li>
+                <li><a href="results.html">Results</a></li>
+                <li><a href="#" id="logoutBtn">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- VOTING SECTION -->
+    <section class="vote-container">
+        <h1>Cast Your Vote</h1>
+        <p>Select one candidate below and submit your vote.</p>
+
+        <form id="voteForm">
+
+            <div class="candidates">
+
+                <!-- Candidate 1 -->
+                <label class="candidate-card">
+                    <input type="radio" name="candidate" value="Candidate A" required>
+                    <div class="card-content">
+                        <h3>Candidate A</h3>
+                        <p>Party Alpha</p>
+                    </div>
+                </label>
+
+                <!-- Candidate 2 -->
+                <label class="candidate-card">
+                    <input type="radio" name="candidate" value="Candidate B">
+                    <div class="card-content">
+                        <h3>Candidate B</h3>
+                        <p>Party Beta</p>
+                    </div>
+                </label>
+
+                <!-- Candidate 3 -->
+                <label class="candidate-card">
+                    <input type="radio" name="candidate" value="Candidate C">
+                    <div class="card-content">
+                        <h3>Candidate C</h3>
+                        <p>Party Gamma</p>
+                    </div>
+                </label>
+
+            </div>
+
+            <button type="submit" class="btn primary">Submit Vote</button>
+
+        </form>
+
+        <!-- MESSAGE -->
+        <div id="message"></div>
+    </section>
+
+    <!-- CONFIRMATION MODAL -->
+    <div class="modal" id="confirmModal">
+        <div class="modal-content">
+            <h2>Confirm Your Vote</h2>
+            <p id="confirmText">Are you sure you want to vote?</p>
+            <div class="modal-buttons">
+                <button id="confirmYes" class="btn primary">Yes, Submit</button>
+                <button id="confirmNo" class="btn secondary">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 VoteSys. All Rights Reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

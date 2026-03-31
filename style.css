@@ -1,0 +1,285 @@
+/* =========================
+   RESET & GLOBAL
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #1a1a1a, #000000);
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* =========================
+   GOLD TEXT EFFECT (3D)
+========================= */
+h1, h2, h3, .logo {
+    background: linear-gradient(145deg, #ffd700, #ffcc00, #b8860b);
+    -webkit-background-clip: text ;
+    color: transparent;
+    text-shadow:
+        0 2px 2px rgba(0,0,0,0.6),
+        0 4px 6px rgba(0,0,0,0.5),
+        0 8px 15px rgba(255,215,0,0.3);
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: rgba(255, 215, 0, 0.05);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar .active {
+    background: linear-gradient(145deg, #ffd700, #b8860b);
+    color: #000;
+    box-shadow: 0 0 15px gold;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    margin: 20px 0;
+    opacity: 0.8;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    margin: 10px;
+}
+
+.btn.primary {
+    background: linear-gradient(145deg, #ffd700, #b8860b);
+    color: black;
+    box-shadow: 0 5px 15px rgba(255,215,0,0.5);
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid gold;
+    color: gold;
+}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(255,215,0,0.6);
+}
+
+/* =========================
+   CARDS (GLASS + GOLD)
+========================= */
+.card,
+.feature-box,
+.auth-box,
+.result-card {
+    background: rgba(255, 215, 0, 0.05);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px;
+    border: 1px solid rgba(255,215,0,0.2);
+    box-shadow: 
+        inset 0 0 10px rgba(255,215,0,0.2),
+        0 10px 30px rgba(0,0,0,0.6);
+    transition: 0.3s;
+}
+
+.card:hover,
+.feature-box:hover,
+.result-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 
+        0 20px 50px rgba(255,215,0,0.3);
+}
+
+/* =========================
+   AUTH FORMS
+========================= */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 400px;
+}
+
+.input-group {
+    margin: 15px 0;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,215,0,0.3);
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+.dashboard {
+    text-align: center;
+    padding: 50px;
+}
+
+.dashboard-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* =========================
+   VOTING CARDS
+========================= */
+.candidates {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.candidate-card {
+    margin: 15px;
+    cursor: pointer;
+}
+
+.candidate-card input {
+    display: none;
+}
+
+.card-content {
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,215,0,0.05);
+    border: 1px solid gold;
+    transition: 0.3s;
+}
+
+.candidate-card input:checked + .card-content {
+    background: linear-gradient(145deg, gold, #b8860b);
+    color: black;
+    transform: scale(1.05);
+}
+
+/* =========================
+   RESULTS
+========================= */
+.progress-bar {
+    background: #222;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.progress {
+    height: 10px;
+    background: gold;
+    width: 0%;
+    transition: 0.5s;
+}
+
+/* =========================
+   MODAL
+========================= */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid gold;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid rgba(255,215,0,0.2);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .dashboard-cards,
+    .candidates {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
